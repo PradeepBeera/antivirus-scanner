@@ -23,16 +23,16 @@ export default function App() {
 
   return (
     <div className="app-container">
-      {/* Dark Mode Toggle */}
+      
       <div className="toggle-container" onClick={() => setDarkMode(!darkMode)}>
         <div className="toggle-knob"></div>
       </div>
 
-      {/* Scanner UI */}
+      
       <div className="scanner-box">
         <h1>Antivirus Scanner</h1>
 
-        {/* Hidden file input + Styled Upload button */}
+ 
         <input
           type="file"
           id="fileUpload"
@@ -43,10 +43,10 @@ export default function App() {
           Upload File
         </label>
 
-        {/* Show selected file name */}
+        
         {file && <p className="file-name">Selected: {file.name}</p>}
 
-        {/* Scan button */}
+        
         <button className="modern-btn" onClick={handleScan}>
           Scan File
         </button>

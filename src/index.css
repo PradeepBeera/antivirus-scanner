@@ -1,4 +1,4 @@
-/* Default Dark */
+
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -15,7 +15,7 @@ body.light {
   color: #222;
 }
 
-/* Scanner Box */
+
 .scanner-box {
   text-align: center;
   padding: 20px;
@@ -24,7 +24,7 @@ body.light {
   box-shadow: 0 0 20px rgba(0,0,0,0.3);
 }
 
-/* Modern Buttons (Upload + Scan) */
+
 .modern-btn {
   display: inline-block;
   margin-top: 15px;
@@ -33,7 +33,7 @@ body.light {
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  background: #28a745;   /* Green */
+  background: #28a745;   
   color: white;
   transition: background 0.3s ease, transform 0.2s ease;
   margin-right: 10px;
@@ -44,13 +44,13 @@ body.light {
   transform: scale(1.05);
 }
 
-/* Dark / Light button adjustment */
+
 body.light .modern-btn {
   background: #28a745;
   color: #fff;
 }
 
-/* Toggle Switch */
+
 .toggle-container {
   position: fixed;
   top: 20px;
@@ -70,7 +70,7 @@ body.light .toggle-container {
   background: #ddd;
 }
 
-/* Knob */
+
 .toggle-knob {
   width: 24px;
   height: 24px;
@@ -79,7 +79,7 @@ body.light .toggle-container {
   transition: transform 0.3s ease;
 }
 
-/* Slide knob right for light mode */
+
 body.light .toggle-knob {
   transform: translateX(30px);
 }
@@ -88,8 +88,8 @@ body.light .toggle-knob {
   font-size: 14px;
   color: #ccc;
 
-  /* Ellipsis for long names */
-  max-width: 200px;      /* you can adjust this width */
+
+  max-width: 200px;      
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -98,4 +98,3 @@ body.light .toggle-knob {
 body.light .file-name {
   color: #333;
 }
-
